@@ -1,0 +1,25 @@
+[package]
+name = "units"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Converts and formats length, mass, volume, temperature, and data sizes with exact fractions"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-units"
+readme = "README.md"
+keywords = ["units", "conversion", "measurement", "cli"]
+categories = ["command-line-utilities", "science"]
+
+[lib]
+name = "units"
+path = "src/lib.rs"
+
+[[bin]]
+name = "units"
+path = "src/main.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-integer = "0.1"
+num-rational = { version = "0.4", default-features = false, features = ["num-bigint-std"] }
+num-traits = "0.2"
