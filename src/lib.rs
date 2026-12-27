@@ -32,3 +32,8 @@ pub type Rational = num_rational::BigRational;
 
 /// The version of this crate and its `units` command.
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
+
+/// Compiles and runs the Rust example in README.md as a doctest.
+#[doc = include_str!("../README.md")]
+#[cfg(doctest)]
+pub struct ReadmeDoctests;
